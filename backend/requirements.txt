@@ -1,0 +1,12 @@
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.11.0,<3.0.0
+pymupdf>=1.25.0,<2.0.0
+litellm>=1.60.0,<2.0.0
+langgraph>=1.0.0,<2.0.0
+langgraph-checkpoint-sqlite>=3.0.0,<4.0.0
+numpy>=2.0.0,<3.0.0
+python-dotenv>=1.0.0,<2.0.0
+python-multipart>=0.0.12,<1.0.0
+httpx>=0.28.0,<1.0.0
+pytest>=8.0.0,<10.0.0

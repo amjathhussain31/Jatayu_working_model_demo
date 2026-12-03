@@ -1,0 +1,10 @@
+{
+  "prompt_hash": "6a9155c2d31f1dcc17e5405e806f4bc94c06b82b1168cb3a3ac7336e9a0c6ca4",
+  "model": "gpt-4o-mini",
+  "temperature": 0.0,
+  "schema_name": "_SummaryLLMOutput",
+  "cached_at": "2026-12-02T13:21:26.482371+00:00",
+  "response": {
+    "summary": "Backtesting EMANDATE-AFA-001 v3 against EMANDATE-AFA-001 v2 across 50,000 SYNTHETIC transactions impacted 8,241 transactions (16.48%). Transactions requiring AFA shifted from 18,354 before to 10,113 after, resulting in 8,241 AFA prompts removed. Impacted transactions by category were credit_card_bill: 2,499, insurance_premium: 2,500, mutual_fund: 3,242, and by channel were card: 3,304, ppi: 1,025, upi: 3,912. All figures are based strictly on SYNTHETIC transaction data and await explicit human compliance approval before production activation."
+  }
+}

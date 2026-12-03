@@ -1,0 +1,10 @@
+[project]
+name = "circular-to-live-rule-backend"
+version = "0.1.0"
+description = "Backend for Circular to Live Rule PoC"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

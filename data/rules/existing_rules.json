@@ -1,0 +1,30 @@
+[
+  {
+    "rule_id": "EMANDATE-AFA-001",
+    "version": 2,
+    "source": {
+      "circular_id": "RBI/2022-23/73",
+      "para": "2",
+      "clause_id": "RBI-2022-23-73-P2"
+    },
+    "status": "APPROVED",
+    "description": "Current live rule (RBI/2022-23/73, June 16 2022): recurring transactions require Additional Factor of Authentication (AFA) when amount > 15000 across all merchant categories.",
+    "when": {
+      "all": [
+        {
+          "field": "txn_type",
+          "op": "==",
+          "value": "recurring"
+        },
+        {
+          "field": "amount",
+          "op": ">",
+          "value": 15000
+        }
+      ]
+    },
+    "then": {
+      "action": "REQUIRE_AFA"
+    }
+  }
+]

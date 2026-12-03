@@ -1,0 +1,22 @@
+{
+  "institution_id": "JATAYU-NBFC-001",
+  "institution_name": "Jatayu FinServe NBFC Ltd.",
+  "institution_type": "NBFC",
+  "regulator": "RBI",
+  "entity_classifications": [
+    "Non-Banking Financial Company (NBFC)",
+    "Non-bank Prepaid Payment Instrument (PPI) issuer",
+    "Mutual Fund Distributor"
+  ],
+  "products_and_channels": {
+    "e_mandates": {
+      "enabled": true,
+      "channels": ["card", "upi", "ppi"]
+    },
+    "mutual_fund_distribution": true,
+    "insurance_premium_collection": false,
+    "credit_card_issuance": false
+  },
+  "current_afa_threshold_inr": 15000,
+  "notes": "NBFC offering card, UPI, and PPI recurring e-mandates and mutual fund distribution."
+}

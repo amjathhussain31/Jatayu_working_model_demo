@@ -1,0 +1,12 @@
+{
+  "prompt_hash": "46a85b438c32cbd6223b804d0113ea86a051d4d1a171114736f0309650fc24b1",
+  "model": "gpt-4o-mini",
+  "temperature": 0.0,
+  "schema_name": "MappingResult",
+  "cached_at": "2026-12-02T12:35:33.114214+00:00",
+  "response": {
+    "obligation_id": "OB-002",
+    "status": "CHANGE",
+    "affects_rule": "EMANDATE-AFA-001"
+  }
+}

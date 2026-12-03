@@ -1,0 +1,12 @@
+{
+  "prompt_hash": "7cb4e63e2d6ca704c302753ebf73a21b712f843f9a546e823bf182f74ec9ed58",
+  "model": "gpt-4o-mini",
+  "temperature": 0.0,
+  "schema_name": "MappingResult",
+  "cached_at": "2026-12-02T12:35:33.112247+00:00",
+  "response": {
+    "obligation_id": "OB-001",
+    "status": "COVERED",
+    "affects_rule": "EMANDATE-AFA-001"
+  }
+}

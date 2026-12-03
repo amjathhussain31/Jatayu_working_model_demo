@@ -1,0 +1,29 @@
+[
+  {
+    "obligation_id": "OB-001",
+    "para": "1",
+    "applies_to_bank": true,
+    "effect": "NO_AFA",
+    "threshold_value": 15000,
+    "categories": [],
+    "supported": false
+  },
+  {
+    "obligation_id": "OB-002",
+    "para": "2",
+    "applies_to_bank": true,
+    "effect": "NO_AFA",
+    "threshold_value": 100000,
+    "categories": ["mutual_fund", "insurance_premium", "credit_card_bill"],
+    "supported": true
+  },
+  {
+    "obligation_id": "OB-003",
+    "para": "3",
+    "applies_to_bank": true,
+    "effect": "EFFECTIVE_IMMEDIATELY",
+    "threshold_value": null,
+    "categories": [],
+    "supported": false
+  }
+]

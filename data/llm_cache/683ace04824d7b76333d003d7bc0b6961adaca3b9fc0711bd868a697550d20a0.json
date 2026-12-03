@@ -1,0 +1,80 @@
+{
+  "prompt_hash": "683ace04824d7b76333d003d7bc0b6961adaca3b9fc0711bd868a697550d20a0",
+  "model": "gpt-4o-mini",
+  "temperature": 0.0,
+  "schema_name": "ObligationExtractionBatch",
+  "cached_at": "2026-12-02T12:11:22.515897+00:00",
+  "response": {
+    "obligations": [
+      {
+        "obligation_id": "OB-001",
+        "source": {
+          "circular_id": "RBI/2023-2024/88",
+          "para": "1",
+          "clause_id": "RBI-2023-2024-88-p1-para-1"
+        },
+        "quote": "A reference is invited to our circular CO.DPSS.POLC.No.S-518/02.14.003/2022-23 dated June 16, 2022 in terms of which relaxation in Additional Factor of Authentication (AFA) was permitted while processing e-mandates / standing instructions on cards, Prepaid Payment Instruments and Unified Payments Interface, for subsequent recurring transactions with values up to ₹15,000/-, subject to conditions listed therein.",
+        "applies_to_bank": true,
+        "applicability_reason": "Applies to Jatayu FinServe NBFC Ltd. as an entity offering recurring e-mandates across card, UPI, and PPI channels; cites prior June 16, 2022 AFA relaxation up to INR 15,000 subject to conditions listed in CO.DPSS.POLC.No.S-518/02.14.003/2022-23.",
+        "trigger": "e_mandate_recurring",
+        "threshold": {
+          "field": "amount",
+          "value": 15000,
+          "inclusive": true
+        },
+        "categories": [],
+        "effect": "NO_AFA",
+        "effective_date": "2022-06-16",
+        "confidence": 0.95,
+        "supported": false,
+        "unsupported_reason": "References external conditions listed in circular CO.DPSS.POLC.No.S-518/02.14.003/2022-23 (e.g., pre-debit notifications and mandate registration) that are not machine-checkable conditions on single-transaction fields (txn_type, amount, category, channel)."
+      },
+      {
+        "obligation_id": "OB-002",
+        "source": {
+          "circular_id": "RBI/2023-2024/88",
+          "para": "2",
+          "clause_id": "RBI-2023-2024-88-p1-para-2"
+        },
+        "quote": "2. In this regard, as announced in the Statement on Developmental and Regulatory Policies dated December 08, 2023, it has been decided to increase the limit from ₹15,000/- to ₹1,00,000/- per transaction for the following categories: (a) subscription to mutual funds, (b) payment of insurance premiums, and (c) credit card bill payments.",
+        "applies_to_bank": true,
+        "applicability_reason": "Applies to Jatayu FinServe NBFC Ltd.: offers card, UPI, and PPI e-mandates and mutual fund distribution; raises the per-transaction AFA relaxation limit from INR 15,000 to INR 1,00,000 for mutual fund subscriptions, insurance premiums, and credit card bill payments.",
+        "trigger": "e_mandate_recurring",
+        "threshold": {
+          "field": "amount",
+          "value": 100000,
+          "inclusive": true
+        },
+        "categories": [
+          "mutual_fund",
+          "insurance_premium",
+          "credit_card_bill"
+        ],
+        "effect": "NO_AFA",
+        "effective_date": "2023-12-12",
+        "confidence": 0.98,
+        "supported": true,
+        "unsupported_reason": null
+      },
+      {
+        "obligation_id": "OB-003",
+        "source": {
+          "circular_id": "RBI/2023-2024/88",
+          "para": "3",
+          "clause_id": "RBI-2023-2024-88-p1-para-3"
+        },
+        "quote": "3. This circular is issued under Section 10 (2) read with Section 18 of the Payment and Settlement Systems Act, 2007 (Act 51 of 2007), and shall come into effect immediately.",
+        "applies_to_bank": true,
+        "applicability_reason": "Applies to all addressed entities including non-bank PPI issuers; establishes immediate legal effect under the Payment and Settlement Systems Act, 2007.",
+        "trigger": "circular_effective_date",
+        "threshold": null,
+        "categories": [],
+        "effect": "EFFECTIVE_IMMEDIATELY",
+        "effective_date": "2023-12-12",
+        "confidence": 0.97,
+        "supported": false,
+        "unsupported_reason": "Statutory issuance authority and effective-date clause; not a machine-checkable condition on transaction fields (txn_type, amount, category, channel)."
+      }
+    ]
+  }
+}
